@@ -1,0 +1,15 @@
+await wavePortal.getTotalWaves()
+await wavePortal.wave()
+await wavePortal.getTotalWaves()
+await wavePortal.deployed();
+const wavePortal = await WavePortal.deploy();
+const WavePortal = await ethers.getContractFactory("WavePortal");
+await wavePortal.getTotalWaves()
+const wavePortal = await WavePortal.attach("0x5FbDB2315678afecb367f032d93F642f64180aa3");
+const WavePortal = await ethers.getContractFactory("WavePortal"); 
+cls
+const wavePortal = await WavePortal.attach("PASTE_ADDRESS_HERE");
+const WavePortal = await ethers.getContractFactory("WavePortal");
+const wavePortal = await WavePortal.attach("PASTE_ADDRESS_HERE");
+const WavePortal = await ethers.getContractFactory("WavePortal");
+exit
